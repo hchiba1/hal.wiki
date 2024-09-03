@@ -1,6 +1,7 @@
 ### build
 
 ```
+$ cd github/hchiba1/hal/
 $ d.build hchiba1/hal2maf
 ```
 
