@@ -15,5 +15,11 @@ $ docker push hchiba1/hal2maf
 ### usage
 
 ```
-$ d.cmd hchiba1/hal2maf hoge.hal hoge.maf
+$ d.cmd hchiba1/hal2maf example.hal example.maf
+```
+
+## 公式のDockerイメージ
+
+```
+$ docker run --rm -v /etc/group:/etc/group:ro -v /etc/passwd:/etc/passwd:ro -v $(pwd):/data -u $(id -u):$(id -g) quay.io/comparative-genomics-toolkit/cactus hal2maf example.hal example.maf
 ```
